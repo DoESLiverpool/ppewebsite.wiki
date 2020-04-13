@@ -19,7 +19,8 @@ Polypropylene.
 Using a laser cutter.
 
 ## How much does each visor cost?
-£1.75  (last updated 6th April, 2020)
+Nothing. People across the North West have kindly donated to our campaign [**here**](https://www.gofundme.com/f/get-visors-into-the-hands-of-healthcare-workers). It would be great if you can help us by donating, any help is a help. All donations help us get more visors in to the hands of those that need it most.
+
 
 ## Where are the visors made?
 Liverpool, UK at DoES Liverpool. More information here. [Link](https://ppe.doesliverpool.com)
