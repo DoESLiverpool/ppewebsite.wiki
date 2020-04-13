@@ -1,0 +1,34 @@
+## What does your laser cut visor look like?
+![IMG_20200406_151515380](https://user-images.githubusercontent.com/739624/78577655-4df1bd00-7826-11ea-9235-caa136fbf681.jpg)
+
+## Is it reusable?
+There are two parts to the laser cut visor: 
+
+* The headband
+* The visor shield – see-through plastic
+
+Depending upon your Trust’s current hygiene policy, you may be able to sanitise the headband for reuse.
+
+## Does the visor have foam?
+No.
+
+## What is the Visor made from?
+Polypropylene.
+
+## How is the visor made?
+Using a laser cutter.
+
+## How much does each visor cost?
+£1.75  (last updated 6th April, 2020)
+
+## Where are the visors made?
+Liverpool, UK at DoES Liverpool. More information here. [Link](https://ppe.doesliverpool.com)
+
+## What other healthcare Trust are using  / ordering?
+* Liverpool Heart & Chest Hospital (Using)
+* Aintree Hospital
+* Manchester Royal Infirmary (MRi)
+* Liverpool Royal
+* Walton Hospital
+* East Lancashire Hospital
+
