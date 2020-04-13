@@ -26,10 +26,10 @@ Nothing. People across the North West have kindly donated to our campaign [**her
 Liverpool, UK at DoES Liverpool. More information here. [Link](https://ppe.doesliverpool.com)
 
 ## What other healthcare Trust are using  / ordering?
-* Liverpool Heart & Chest Hospital (Using)
-* Aintree Hospital
-* Manchester Royal Infirmary (MRi)
-* Liverpool Royal
+* Liverpool Heart & Chest Hospital `(Using)`
 * Walton Hospital
+* Aintree Hospital `(Ordered)`
+* Liverpool Royal
 * East Lancashire Hospital
+* Manchester Royal Infirmary (MRi) `(Ordered)`
 
